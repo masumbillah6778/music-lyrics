@@ -1,10 +1,10 @@
 console.clear();
 
 var _data = '';
-var currentLine = 'https://masumbillah6778.github.io/json/music-lyrics/bangla/manus-namer-aponjon.json';
+var currentLine = '';
 mounted();
 async function setLyric() {
-  await fetch('', {
+  await fetch('https://masumbillah6778.github.io/json/music-lyrics/bangla/manus-namer-aponjon.json', {
     method: 'GET',
   })
     .then((response) => response.json())
